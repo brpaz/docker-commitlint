@@ -54,7 +54,7 @@ jobs:
     needs: check-latest-commitlint-version
     permissions:
       packages: write
-    uses: brpaz/docker-commitlint/.github/workflows/release.yml@main
+    uses: ./.github/workflows/release.yml
     with:
       commitlint_version: ${{ needs.check-latest-commitlint-version.outputs.commitlint_version }}
     secrets:
